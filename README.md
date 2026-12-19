@@ -4,7 +4,7 @@
 
 Logiciel gratuit et indépendant pour Windows, en français. Bêta de test.
 
-> **Aucune version n'est encore publiée.** La première bêta apparaîtra dans la section [Releases](../../releases).
+> **Première bêta disponible : 1.1.0-beta.1.** Téléchargement dans la section [Releases](../../releases).
 
 ## Ce qu'il fait
 
